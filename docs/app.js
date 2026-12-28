@@ -1,10 +1,13 @@
 import { RIGHT_STARTS, addDays, mailLink, showDate, todayInIndia, waitDays, writeLetter } from './letter.js'
+import { words } from './text.js'
 
 const $ = (id) => document.getElementById(id)
 const KEY = 'delete-my-data-india'
 const FIELDS = ['name', 'phone', 'email', 'kind', 'lang']
-const CONTACT = { privacy: 'Privacy team', grievance: 'Grievance officer', support: 'Customer support' }
-const STATUS = { waiting: 'Waiting for an answer', done: 'They said it is done', refused: 'They said no' }
+const LANG = document.documentElement.lang === 'hi' ? 'hi' : 'en'
+const T = words[LANG]
+const day = (date) => showDate(date, LANG)
+const typeName = (c) => T.category(c.category, categories[c.category])
 
 const today = todayInIndia()
 let companies = []
@@ -47,23 +50,23 @@ function rememberPerson() {
 }
 
 function drawList() {
-  const words = $('search').value.trim().toLowerCase()
+  const query = $('search').value.trim().toLowerCase()
   const type = $('category').value
   const found = companies.filter(
     (c) =>
-      (!type || c.category === type) && `${c.name} ${categories[c.category]}`.toLowerCase().includes(words),
+      (!type || c.category === type) && `${c.name} ${categories[c.category]} ${typeName(c)}`.toLowerCase().includes(query),
   )
   $('count').textContent = found.length
-    ? `${found.length} of ${companies.length} companies`
-    : 'No company found. You can ask us to add it on GitHub.'
+    ? T.count(found.length, companies.length)
+    : T.notFound
   $('list').replaceChildren(
     ...found.map((c) =>
       make('li', {},
         make('strong', { textContent: c.name }),
-        make('small', { textContent: `${categories[c.category]} · ${CONTACT[c.contact]}` }),
+        make('small', { textContent: `${typeName(c)} · ${T.contact[c.contact]}` }),
         make('small', { textContent: c.email }),
         make('div', { className: 'row' },
-          make('button', { type: 'button', textContent: 'Write letter', ariaLabel: `Write letter to ${c.name}`, onclick: () => show(c) }),
+          make('button', { type: 'button', textContent: T.write, ariaLabel: T.writeTo(c.name), onclick: () => show(c) }),
         ),
       ),
     ),
@@ -80,25 +83,25 @@ function drawSent() {
       const last = s.reminded ?? s.date
       const due = addDays(last, waitDays(last))
       const status = make('select', {
-        ariaLabel: `Answer from ${c.name}`,
+        ariaLabel: T.answerFrom(c.name),
         onchange: (e) => { s.status = e.target.value; save(); drawSent() },
-      }, ...Object.entries(STATUS).map(([value, textContent]) => make('option', { value, textContent })))
+      }, ...Object.entries(T.status).map(([value, textContent]) => make('option', { value, textContent })))
       status.value = s.status
       const item = make('li', {},
         make('strong', { textContent: c.name }),
-        make('small', { textContent: `Sent on ${showDate(s.date)}${s.reminded ? `, reminder on ${showDate(s.reminded)}` : ''}` }),
+        make('small', { textContent: T.sentOn(day(s.date)) + (s.reminded ? T.remindedOn(day(s.reminded)) : '') }),
         status,
       )
       if (s.status === 'waiting')
         item.append(make('small', {
           className: due <= today ? 'due' : '',
-          textContent: due <= today ? 'Time to send a reminder' : `Send a reminder after ${showDate(due)}`,
+          textContent: due <= today ? T.due : T.dueAfter(day(due)),
         }))
       const row = make('div', { className: 'row' })
       if (s.status !== 'done')
-        row.append(make('button', { type: 'button', textContent: 'Write reminder', ariaLabel: `Write reminder to ${c.name}`, onclick: () => show(c, s) }))
+        row.append(make('button', { type: 'button', textContent: T.remind, ariaLabel: T.remindTo(c.name), onclick: () => show(c, s) }))
       row.append(make('button', {
-        type: 'button', textContent: 'Remove', ariaLabel: `Remove ${c.name}`,
+        type: 'button', textContent: T.remove, ariaLabel: T.removeName(c.name),
         onclick: () => { saved.sent = saved.sent.filter((x) => x !== s); save(); drawSent() },
       }))
       item.append(row)
@@ -117,16 +120,16 @@ function show(company, sent) {
     lang: p.lang,
     firstSent: firstSent ?? undefined,
   })
-  $('d-title').textContent = `${sent ? 'Reminder' : 'Letter'} to ${company.name}`
+  $('d-title').textContent = (sent ? T.reminderTitle : T.letterTitle)(company.name)
   $('d-steps').hidden = !company.steps
-  $('d-steps').textContent = company.steps ? `Quicker way, from their policy. ${company.steps}` : ''
+  $('d-steps').textContent = company.steps ? T.quicker(T.step(company.steps)) : ''
   $('d-to').textContent = company.email
   $('d-missing').hidden = Boolean(p.name.trim() && (p.phone.trim() || p.email.trim()))
   $('d-subject').value = letter.subject
   $('d-body').value = letter.body
   $('d-body').lang = p.lang
   $('d-source').href = company.source
-  $('d-checked').textContent = showDate(company.checked)
+  $('d-checked').textContent = day(company.checked)
   $('d-status').textContent = ''
   updateLinks()
   $('dialog').showModal()
@@ -152,9 +155,7 @@ async function copy() {
 function openMail(app) {
   if (!mailLink(app, open.email, letterNow()).paste) return
   copy().then((ok) => {
-    $('d-status').textContent = ok
-      ? 'This letter is too long for a link, so it is copied. Paste it into the email.'
-      : 'This letter is too long for a link. Copy the letter above and paste it into the email.'
+    $('d-status').textContent = ok ? T.pasted : T.copyByHand
   })
 }
 
@@ -166,7 +167,7 @@ function markSent() {
     saved.sent.unshift({ id: open.id, kind: $('kind').value, date: today, status: 'waiting' })
   }
   if (!save()) {
-    $('d-status').textContent = 'This browser does not allow saving. Write the date down yourself.'
+    $('d-status').textContent = T.noSaving
     drawSent()
     return
   }
@@ -176,7 +177,7 @@ function markSent() {
 }
 
 function clearAll() {
-  if (!confirm('Remove your details and your list of requests from this browser?')) return
+  if (!confirm(T.confirmClear)) return
   saved = { person: null, sent: [] }
   save()
   $('you').reset()
@@ -184,10 +185,7 @@ function clearAll() {
   drawSent()
 }
 
-$('law').textContent =
-  today < RIGHT_STARTS
-    ? 'Today, rules from 2011 let you withdraw your consent in writing, and ask companies to resolve complaints within one month. From 13 May 2027, the Digital Personal Data Protection Act gives you a right to have your data deleted. Until then, some companies may say no. The letters here change by themselves on that day.'
-    : 'The Digital Personal Data Protection Act gives you a right to ask a company to delete data you agreed to share. Companies have up to 90 days to answer complaints. After that you can go to the Data Protection Board of India.'
+$('law').textContent = today < RIGHT_STARTS ? T.lawBefore : T.lawAfter
 
 if (saved.person) {
   for (const id of FIELDS) if (saved.person[id]) $(id).value = saved.person[id]
@@ -203,18 +201,18 @@ $('d-body').addEventListener('input', updateLinks)
 $('d-mail').addEventListener('click', () => openMail('mail'))
 $('d-gmail').addEventListener('click', () => openMail('gmail'))
 $('d-copy').addEventListener('click', async () => {
-  $('d-status').textContent = (await copy()) ? 'Copied.' : 'Press Ctrl+C or Cmd+C to copy.'
+  $('d-status').textContent = (await copy()) ? T.copied : T.pressCopy
 })
 $('d-sent').addEventListener('click', markSent)
 $('clear').addEventListener('click', clearAll)
 
 try {
-  const response = await fetch('companies.json')
+  const response = await fetch(new URL('companies.json', import.meta.url))
   if (!response.ok) throw new Error(String(response.status))
   ;({ companies, categories } = await response.json())
-  for (const [value, textContent] of Object.entries(categories)) $('category').append(make('option', { value, textContent }))
+  for (const [value, textContent] of Object.entries(categories)) $('category').append(make('option', { value, textContent: T.category(value, textContent) }))
   drawList()
   drawSent()
 } catch {
-  $('count').textContent = 'The company list did not load. Please reload the page.'
+  $('count').textContent = T.loadFailed
 }

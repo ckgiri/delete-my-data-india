@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Delete My Data India: कंपनियों से अपना डेटा हटवाएँ</title>
+<meta name="description" content="कंपनी चुनें, हिंदी या अंग्रेज़ी में तैयार चिट्ठी पाएँ और अपने ईमेल से भेजें। मुफ़्त, बिना साइन अप, कुछ भी अपलोड नहीं होता।">
+<link rel="alternate" hreflang="en" href="https://ckgiri.github.io/delete-my-data-india/">
+<link rel="alternate" hreflang="hi" href="https://ckgiri.github.io/delete-my-data-india/hi/">
+<link rel="alternate" hreflang="x-default" href="https://ckgiri.github.io/delete-my-data-india/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="module" src="../app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">सीधे फ़ॉर्म पर जाएँ</a>
+<header>
+  <div class="wrap">
+    <p class="lang"><a href="../" hreflang="en" lang="en">Read in English</a></p>
+    <h1>Delete My Data India</h1>
+    <p class="lead">पुराने ऐप के पास अब भी आपका नाम, नंबर और पता हो सकता है। उनसे इसे हटाने के लिए कहें।</p>
+    <ul class="facts">
+      <li>मुफ़्त, बिना साइन अप</li>
+      <li>आप अपने ईमेल से भेजते हैं</li>
+      <li>आपकी जानकारी इसी ब्राउज़र में रहती है</li>
+    </ul>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <noscript><p class="note">चिट्ठी लिखने के लिए इस पेज को JavaScript चाहिए। कंपनियों के ईमेल की सूची <a href="https://github.com/ckgiri/delete-my-data-india/blob/main/COMPANIES.md">GitHub</a> पर भी है।</p></noscript>
+
+  <section aria-labelledby="h-you">
+    <h2 id="h-you"><span>1</span> आपकी जानकारी</h2>
+    <p>वही फ़ोन नंबर और ईमेल लिखें जो आपने कंपनी को दिया था। इनसे कंपनी आपका खाता ढूँढेगी।</p>
+    <form id="you" class="fields" autocomplete="on">
+      <label>आपका नाम <input id="name" name="name" autocomplete="name" maxlength="80"></label>
+      <label>फ़ोन नंबर <input id="phone" name="tel" type="tel" autocomplete="tel" maxlength="20"></label>
+      <label>ईमेल <input id="email" name="email" type="email" autocomplete="email" maxlength="120"></label>
+      <label>आप क्या चाहते हैं?
+        <select id="kind">
+          <option value="delete">मेरा खाता और डेटा हटाएँ</option>
+          <option value="marketing">सिर्फ़ मार्केटिंग के कॉल और मैसेज बंद करें</option>
+        </select>
+      </label>
+      <label>चिट्ठी की भाषा
+        <select id="lang"><option value="hi">हिंदी</option><option value="en">English</option></select>
+      </label>
+    </form>
+    <label class="check"><input type="checkbox" id="remember"> मेरी जानकारी इस ब्राउज़र में याद रखें। अगर कंप्यूटर दूसरे लोग भी चलाते हैं, तो इसे न चुनें।</label>
+  </section>
+
+  <section class="note" aria-labelledby="h-before">
+    <h2 id="h-before">चिट्ठी भेजने से पहले</h2>
+    <ul>
+      <li>वॉलेट का पैसा, पॉइंट और रिफ़ंड पहले निकाल लें। ये बाद में शायद न मिलें।</li>
+      <li>ज़रूरी बिल, पॉलिसी के कागज़, टिकट और सर्टिफ़िकेट सेव कर लें।</li>
+      <li>लोन, निवेश और पॉलिसी पहले बंद करें। इनके चालू रहते कंपनी मना कर सकती है।</li>
+      <li>OTP, PIN या पासवर्ड कभी किसी को न भेजें।</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-pick">
+    <h2 id="h-pick"><span>2</span> कंपनी चुनें</h2>
+    <div class="fields two">
+      <label>खोजें <input id="search" type="search" placeholder="Swiggy, लोन, नौकरी…"></label>
+      <label>प्रकार <select id="category"><option value="">सभी प्रकार</option></select></label>
+    </div>
+    <p id="count" role="status"></p>
+    <ul id="list" class="list"></ul>
+  </section>
+
+  <section aria-labelledby="h-sent">
+    <h2 id="h-sent"><span>3</span> आपके अनुरोध</h2>
+    <p id="none">अभी यहाँ कुछ नहीं है। चिट्ठी भेजने के बाद “मैंने भेज दी” दबाएँ, ताकि तारीख याद रहे।</p>
+    <ul id="sent" class="list"></ul>
+    <button type="button" id="clear" class="plain" hidden>इस ब्राउज़र में सेव सब कुछ हटाएँ</button>
+  </section>
+
+  <section aria-labelledby="h-law">
+    <h2 id="h-law">कानून क्या कहता है</h2>
+    <p id="law"></p>
+    <p>अगर कोई दूसरा कानून कहे, तो कंपनी कुछ डेटा रख सकती है। जैसे, बैंक और लोन कंपनियों को आपके जाने के बाद भी पहचान के रिकॉर्ड पाँच साल तक रखने होते हैं। यह सामान्य जानकारी है, कानूनी सलाह नहीं।</p>
+  </section>
+</main>
+<footer class="wrap">
+  <p><a href="https://github.com/ckgiri/delete-my-data-india">सोर्स कोड</a> · <a href="https://github.com/ckgiri/delete-my-data-india/issues">गलत ईमेल बताएँ</a> · इस सूची की किसी कंपनी से हमारा संबंध नहीं है।</p>
+</footer>
+
+<dialog id="dialog" aria-labelledby="d-title">
+  <form method="dialog"><button class="close" aria-label="बंद करें">×</button></form>
+  <h2 id="d-title"></h2>
+  <p id="d-steps" class="note"></p>
+  <p>किसे: <strong id="d-to"></strong></p>
+  <p id="d-missing" class="warn" hidden>पहले अपना नाम और फ़ोन नंबर या ईमेल लिखें, ताकि कंपनी आपका खाता ढूँढ सके।</p>
+  <label>विषय <input id="d-subject"></label>
+  <label>चिट्ठी। आप इसे बदल सकते हैं। <textarea id="d-body" rows="14"></textarea></label>
+  <div class="buttons">
+    <a id="d-mail" class="button" href="#">मेरे मेल ऐप में खोलें</a>
+    <a id="d-gmail" class="button" href="#" target="_blank" rel="noopener noreferrer">Gmail में खोलें</a>
+    <button type="button" id="d-copy">चिट्ठी कॉपी करें</button>
+  </div>
+  <p id="d-status" role="status"></p>
+  <button type="button" id="d-sent" class="main">मैंने भेज दी</button>
+  <p class="small">यह ईमेल <a id="d-source" target="_blank" rel="noopener noreferrer">कंपनी के अपने पेज</a> पर <span id="d-checked"></span> को मिला।</p>
+</dialog>
+</body>
+</html>

@@ -10,6 +10,8 @@ New companies and corrected emails are the most useful help.
 6. Put today's date in `checked`.
 7. Run `npm run list` and `npm test`. You need Node.js 22 or newer and no other installs.
 
+The page and the README are in English and Hindi. Change both if you can: `docs/index.html` with `docs/hi/index.html`, `docs/text.js`, and `README.md` with `README.hi.md`. If you can only change one, say so in the pull request.
+
 To see the page on your computer, serve the `docs` folder with any local web server.
 
 Please never post your own phone number, email or letters in an issue.

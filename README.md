@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <b>English</b> · <a href="README.hi.md">हिंदी में पढ़ें</a>
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
   <a href="https://github.com/ckgiri/delete-my-data-india/stargazers"><img src="https://img.shields.io/github/stars/ckgiri/delete-my-data-india?style=social" alt="GitHub stars"></a>

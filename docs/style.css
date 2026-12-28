@@ -39,3 +39,5 @@ footer{padding-bottom:40px;color:var(--soft)}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:10px;top:10px;background:#fff;color:#000;padding:8px}
 [hidden]{display:none!important}
+.lang{margin:0 0 14px}
+.lang a{color:#fff;font-weight:600}

@@ -1,0 +1,113 @@
+// Words the page script shows, in both languages. The rest is in index.html and hi/index.html.
+
+const en = {
+  contact: { privacy: 'Privacy team', grievance: 'Grievance officer', support: 'Customer support' },
+  status: { waiting: 'Waiting for an answer', done: 'They said it is done', refused: 'They said no' },
+  category: (_, title) => title,
+  step: (text) => text,
+  count: (found, all) => `${found} of ${all} companies`,
+  notFound: 'No company found. You can ask us to add it on GitHub.',
+  write: 'Write letter',
+  writeTo: (name) => `Write letter to ${name}`,
+  remind: 'Write reminder',
+  remindTo: (name) => `Write reminder to ${name}`,
+  remove: 'Remove',
+  removeName: (name) => `Remove ${name}`,
+  answerFrom: (name) => `Answer from ${name}`,
+  sentOn: (date) => `Sent on ${date}`,
+  remindedOn: (date) => `, reminder on ${date}`,
+  due: 'Time to send a reminder',
+  dueAfter: (date) => `Send a reminder after ${date}`,
+  letterTitle: (name) => `Letter to ${name}`,
+  reminderTitle: (name) => `Reminder to ${name}`,
+  quicker: (step) => `Quicker way, from their policy. ${step}`,
+  pasted: 'This letter is too long for a link, so it is copied. Paste it into the email.',
+  copyByHand: 'This letter is too long for a link. Copy the letter above and paste it into the email.',
+  noSaving: 'This browser does not allow saving. Write the date down yourself.',
+  confirmClear: 'Remove your details and your list of requests from this browser?',
+  copied: 'Copied.',
+  pressCopy: 'Press Ctrl+C or Cmd+C to copy.',
+  loadFailed: 'The company list did not load. Please reload the page.',
+  lawBefore:
+    'Today, rules from 2011 let you withdraw your consent in writing, and ask companies to resolve complaints within one month. From 13 May 2027, the Digital Personal Data Protection Act gives you a right to have your data deleted. Until then, some companies may say no. The letters here change by themselves on that day.',
+  lawAfter:
+    'The Digital Personal Data Protection Act gives you a right to ask a company to delete data you agreed to share. Companies have up to 90 days to answer complaints. After that you can go to the Data Protection Board of India.',
+}
+
+export const categoriesHi = {
+  food: 'खाना और किराना',
+  shopping: 'शॉपिंग',
+  travel: 'यात्रा',
+  telecom: 'फ़ोन और टीवी',
+  payments: 'पेमेंट',
+  loans: 'लोन और क्रेडिट',
+  insurance: 'बीमा',
+  investing: 'निवेश',
+  jobs: 'नौकरी',
+  property: 'घर और प्रॉपर्टी',
+  health: 'सेहत',
+  education: 'पढ़ाई',
+  matrimony: 'शादी',
+  entertainment: 'मनोरंजन और समाचार',
+  cars: 'कार और बाइक',
+  delivery: 'डिलीवरी',
+}
+
+// App menus are in English, so the names of the buttons stay in English.
+export const stepsHi = {
+  'In the app: My Account, Help/Need Help, Account & Health Records, I want to delete my account.':
+    'ऐप में: My Account, Help/Need Help, Account & Health Records, I want to delete my account चुनें।',
+  'Use the "Contact Us" link at the bottom of the website.': 'वेबसाइट में सबसे नीचे "Contact Us" लिंक खोलें।',
+  'Use the account settings on the website.': 'वेबसाइट पर अपने खाते की सेटिंग्स खोलें।',
+  'On the website: use the profile and settings sections.': 'वेबसाइट पर: प्रोफ़ाइल और सेटिंग्स खोलें।',
+  'In the app: ask through Help and Support.': 'ऐप में: Help and Support से अनुरोध करें।',
+  'The privacy policy has a link to delete your account.': 'प्राइवेसी पॉलिसी में खाता हटाने का लिंक है।',
+  'In the app: use the Settings section.': 'ऐप में: Settings खोलें।',
+  'In the app or website: Settings, Account Settings.': 'ऐप या वेबसाइट पर: Settings, फिर Account Settings खोलें।',
+  'On the website: close your account on the profile settings page.': 'वेबसाइट पर: प्रोफ़ाइल सेटिंग्स पेज से खाता बंद करें।',
+  'On the website: use the settings in your account.': 'वेबसाइट पर: अपने खाते की सेटिंग्स खोलें।',
+  'On the website or app: account settings, delete account.': 'वेबसाइट या ऐप पर: खाते की सेटिंग्स में Delete account चुनें।',
+  'In the app: ask for account deletion in the profile section.': 'ऐप में: प्रोफ़ाइल से खाता हटाने का अनुरोध करें।',
+  'In the app: use the Help section.': 'ऐप में: Help खोलें।',
+  'The website has an "Account Deletion" link at the bottom.': 'वेबसाइट में सबसे नीचे "Account Deletion" लिंक है।',
+  'In the app: Settings, Support, Delete Account.': 'ऐप में: Settings, Support, फिर Delete Account चुनें।',
+  'Sign in and open the account settings section.': 'साइन इन करें और खाते की सेटिंग्स खोलें।',
+  'In the app or on the website: use the privacy menus.': 'ऐप या वेबसाइट पर: प्राइवेसी मेन्यू खोलें।',
+  'In the app: Profile, Settings, Delete Account.': 'ऐप में: Profile, Settings, फिर Delete Account चुनें।',
+}
+
+const hi = {
+  contact: { privacy: 'प्राइवेसी टीम', grievance: 'शिकायत अधिकारी', support: 'कस्टमर सपोर्ट' },
+  status: { waiting: 'जवाब का इंतज़ार है', done: 'कंपनी ने कहा, काम हो गया', refused: 'कंपनी ने मना किया' },
+  category: (key, title) => categoriesHi[key] ?? title,
+  step: (text) => stepsHi[text] ?? text,
+  count: (found, all) => `${all} में से ${found} कंपनियाँ`,
+  notFound: 'कोई कंपनी नहीं मिली। आप GitHub पर उसे जोड़ने के लिए कह सकते हैं।',
+  write: 'चिट्ठी लिखें',
+  writeTo: (name) => `${name} को चिट्ठी लिखें`,
+  remind: 'फिर से याद दिलाएँ',
+  remindTo: (name) => `${name} को फिर से याद दिलाएँ`,
+  remove: 'हटाएँ',
+  removeName: (name) => `${name} को सूची से हटाएँ`,
+  answerFrom: (name) => `${name} का जवाब`,
+  sentOn: (date) => `${date} को भेजा`,
+  remindedOn: (date) => `, ${date} को याद दिलाया`,
+  due: 'अब याद दिलाने का समय है',
+  dueAfter: (date) => `${date} के बाद याद दिलाएँ`,
+  letterTitle: (name) => `${name} को चिट्ठी`,
+  reminderTitle: (name) => `${name} को याद दिलाने की चिट्ठी`,
+  quicker: (step) => `कंपनी की पॉलिसी में दिया आसान तरीका। ${step}`,
+  pasted: 'यह चिट्ठी लिंक के लिए लंबी है, इसलिए कॉपी कर दी गई है। इसे ईमेल में पेस्ट करें।',
+  copyByHand: 'यह चिट्ठी लिंक के लिए लंबी है। ऊपर से चिट्ठी कॉपी करके ईमेल में पेस्ट करें।',
+  noSaving: 'यह ब्राउज़र सेव करने नहीं देता। तारीख खुद लिखकर रख लें।',
+  confirmClear: 'क्या इस ब्राउज़र से आपकी जानकारी और अनुरोधों की सूची हटा दें?',
+  copied: 'कॉपी हो गया।',
+  pressCopy: 'कॉपी करने के लिए Ctrl+C या Cmd+C दबाएँ।',
+  loadFailed: 'कंपनियों की सूची नहीं खुली। कृपया पेज फिर से लोड करें।',
+  lawBefore:
+    'आज 2011 के नियम लागू हैं। इनके तहत आप लिखकर अपनी सहमति वापस ले सकते हैं, और कंपनी को एक महीने में शिकायत का समाधान करना होता है। 13 मई 2027 से डिजिटल पर्सनल डेटा प्रोटेक्शन कानून आपको अपना डेटा हटवाने का अधिकार देगा। तब तक कुछ कंपनियाँ मना कर सकती हैं। उस दिन से यहाँ की चिट्ठियाँ अपने आप नए कानून के अनुसार बदल जाएँगी।',
+  lawAfter:
+    'डिजिटल पर्सनल डेटा प्रोटेक्शन कानून आपको वह डेटा हटवाने का अधिकार देता है, जो आपने अपनी सहमति से दिया था। कंपनी के पास शिकायत का जवाब देने के लिए 90 दिन तक का समय है। उसके बाद आप भारत के डेटा प्रोटेक्शन बोर्ड के पास जा सकते हैं।',
+}
+
+export const words = { en, hi }
