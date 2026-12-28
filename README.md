@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ckgiri.github.io/delete-my-data-india/"><b>Open the free tool</b></a> · <a href="COMPANIES.md">See all 146 companies</a>
+  <a href="https://ckgiri.github.io/delete-my-data-india/"><b>Open the free tool</b></a> · <a href="COMPANIES.md">See all 163 companies</a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ You can ask them to delete it. The hard part is finding the right email address 
 ## How it works
 
 1. **Add your details.** Use the phone number and email you gave the company.
-2. **Pick a company.** There are 146, from Jio, Swiggy and PhonePe to loan apps and insurance.
+2. **Pick a company.** There are 163, from Jio, Swiggy and PhonePe to loan apps and insurance.
 3. **Send the letter.** It opens in your own mail app or Gmail, in English or Hindi. Read it, change it if you like, and press send.
 4. **Keep track.** Press "I sent it". The page shows when it is time to send a reminder.
 
@@ -82,7 +82,7 @@ Usually no. Credit bureaus such as CIBIL keep loan records under their own law, 
 
 ## Where the emails come from
 
-Every address was found in the company's own policy page or website, and each one links to it. For 41 companies the best address we found was customer support. Uber and Dream11 are not on the list, because their policies tell you to delete your account inside the app. We have not written to the companies to test the addresses.
+Every address was found in the company's own policy page or website, and each one links to it. For 6 companies it comes from their official app page on Google Play. For 49 companies the best address we found was customer support. We have not written to the companies to test the addresses.
 
 ## References
 

@@ -338,6 +338,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "cred",
+      "name": "CRED",
+      "category": "payments",
+      "email": "grievanceofficer@cred.club",
+      "contact": "grievance",
+      "source": "https://cred.club/legal/other-disclosures",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "croma",
       "name": "Croma",
       "category": "shopping",
@@ -408,6 +417,16 @@
       "contact": "support",
       "source": "https://www.dominos.co.in/privacy-policy",
       "checked": "2026-12-28"
+    },
+    {
+      "id": "dream11",
+      "name": "Dream11",
+      "category": "entertainment",
+      "email": "support@dream11.com",
+      "contact": "support",
+      "source": "https://play.google.com/store/apps/details?id=com.dream11.fantasy.cricket.football.kabaddi",
+      "checked": "2026-12-28",
+      "steps": "In the app: ask through Help and Support."
     },
     {
       "id": "droom",
@@ -491,6 +510,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "gaana",
+      "name": "Gaana",
+      "category": "entertainment",
+      "email": "feedback@gaana.com",
+      "contact": "grievance",
+      "source": "https://gaana.com/privacy_policy.html",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "goibibo",
       "name": "Goibibo",
       "category": "travel",
@@ -499,6 +527,24 @@
       "source": "https://www.goibibo.com/info/privacy",
       "checked": "2026-12-28",
       "steps": "The privacy policy has a link to delete your account."
+    },
+    {
+      "id": "groww",
+      "name": "Groww",
+      "category": "investing",
+      "email": "support@groww.in",
+      "contact": "grievance",
+      "source": "https://groww.in/pages/general-privacy-policy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "hdfc-ergo",
+      "name": "HDFC ERGO",
+      "category": "insurance",
+      "email": "grievance@hdfcergo.com",
+      "contact": "grievance",
+      "source": "https://www.hdfcergo.com/customer-voice/grievances",
+      "checked": "2026-12-28"
     },
     {
       "id": "healthians",
@@ -546,6 +592,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "indigo",
+      "name": "IndiGo",
+      "category": "travel",
+      "email": "nodalofficer@goindigo.in",
+      "contact": "grievance",
+      "source": "https://www.goindigo.in/contact-us.html",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "indmoney",
       "name": "INDmoney",
       "category": "investing",
@@ -583,6 +638,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "irctc",
+      "name": "IRCTC",
+      "category": "travel",
+      "email": "etickets@irctc.co.in",
+      "contact": "support",
+      "source": "https://contents.irctc.co.in/en/ContactUsEn.html",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "ixigo",
       "name": "ixigo",
       "category": "travel",
@@ -616,6 +680,15 @@
       "email": "hello@jiohotstar.com",
       "contact": "support",
       "source": "https://www.hotstar.com/privacy-policy/in",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "jiomart",
+      "name": "JioMart",
+      "category": "shopping",
+      "email": "grievanceofficer@jiomart.com",
+      "contact": "grievance",
+      "source": "https://www.jiomart.com/page/terms-and-conditions",
       "checked": "2026-12-28"
     },
     {
@@ -716,6 +789,15 @@
       "email": "grievances@lybrate.com",
       "contact": "grievance",
       "source": "https://www.lybrate.com/privacy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "magicbricks",
+      "name": "MagicBricks",
+      "category": "property",
+      "email": "grievance@magicbricks.com",
+      "contact": "grievance",
+      "source": "https://property.magicbricks.com/terms/privacy-policy.html",
       "checked": "2026-12-28"
     },
     {
@@ -821,6 +903,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "namma-yatri",
+      "name": "Namma Yatri",
+      "category": "travel",
+      "email": "support@nammayatri.in",
+      "contact": "support",
+      "source": "https://play.google.com/store/apps/details?id=in.juspay.nammayatri",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "naukri",
       "name": "Naukri",
       "category": "jobs",
@@ -883,6 +974,16 @@
       "contact": "grievance",
       "source": "https://www.olacabs.com/tnc?doc=india-privacy-policy",
       "checked": "2026-12-28"
+    },
+    {
+      "id": "olx-india",
+      "name": "OLX India",
+      "category": "shopping",
+      "email": "support@olx.in",
+      "contact": "support",
+      "source": "https://play.google.com/store/apps/details?id=com.olx.southasia",
+      "checked": "2026-12-28",
+      "steps": "On the website or app: account settings, delete account."
     },
     {
       "id": "oyo",
@@ -1132,6 +1233,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "sonyliv",
+      "name": "SonyLIV",
+      "category": "entertainment",
+      "email": "feedbacksonyliv@setindia.com",
+      "contact": "support",
+      "source": "https://play.google.com/store/apps/details?id=com.sonyliv",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "spinny",
       "name": "Spinny",
       "category": "cars",
@@ -1147,6 +1257,15 @@
       "email": "privacy@starhealth.in",
       "contact": "privacy",
       "source": "https://www.starhealth.in/privacy-policy/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "super-money",
+      "name": "super.money",
+      "category": "payments",
+      "email": "help@super.money",
+      "contact": "support",
+      "source": "https://play.google.com/store/apps/details?id=money.super.payments",
       "checked": "2026-12-28"
     },
     {
@@ -1213,6 +1332,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "timesjobs",
+      "name": "TimesJobs",
+      "category": "jobs",
+      "email": "grievance@timesjobs.com",
+      "contact": "grievance",
+      "source": "https://www.timesjobs.com/privacyPolicy",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "truebalance",
       "name": "TrueBalance",
       "category": "loans",
@@ -1241,6 +1369,25 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "trulymadly",
+      "name": "TrulyMadly",
+      "category": "matrimony",
+      "email": "contact@trulymadly.com",
+      "contact": "support",
+      "source": "https://trulymadly.com/privacy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "uber",
+      "name": "Uber",
+      "category": "travel",
+      "email": "support@uber.com",
+      "contact": "support",
+      "source": "https://play.google.com/store/apps/details?id=com.ubercab",
+      "checked": "2026-12-28",
+      "steps": "In the app or on the website: use the privacy menus."
+    },
+    {
       "id": "unacademy",
       "name": "Unacademy",
       "category": "education",
@@ -1265,6 +1412,15 @@
       "email": "privacy@rksv.in",
       "contact": "privacy",
       "source": "https://upstox.com/privacy-policy/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "urban-company",
+      "name": "Urban Company",
+      "category": "shopping",
+      "email": "privacy@urbancompany.com",
+      "contact": "privacy",
+      "source": "https://www.urbancompany.com/policies?countryId=IND&language=en&policyType=privacy_policy&userType=customer",
       "checked": "2026-12-28"
     },
     {

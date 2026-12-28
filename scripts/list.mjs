@@ -6,7 +6,7 @@ export function makeList({ categories, companies }) {
   for (const [key, title] of Object.entries(categories)) {
     out.push(`## ${title}`, '', '| Company | Write to | Found in | Checked |', '|---|---|---|---|')
     for (const c of companies.filter((c) => c.category === key))
-      out.push(`| ${c.name.replaceAll('|', '\\|')} | ${c.email} | [Policy](${c.source}) | ${c.checked} |`)
+      out.push(`| ${c.name.replaceAll('|', '\\|')} | ${c.email} | [Company page](${c.source}) | ${c.checked} |`)
     out.push('')
   }
   return out.join('\n')
