@@ -19,12 +19,39 @@
   },
   "companies": [
     {
+      "id": "5paisa",
+      "name": "5paisa",
+      "category": "investing",
+      "email": "support@5paisa.com",
+      "contact": "support",
+      "source": "https://www.5paisa.com/privacy-policy",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "99acres",
       "name": "99acres",
       "category": "property",
       "email": "privacy@infoedge.com",
       "contact": "privacy",
       "source": "https://www.99acres.com/info/privacy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "abhibus",
+      "name": "AbhiBus",
+      "category": "travel",
+      "email": "support@abhibus.com",
+      "contact": "support",
+      "source": "https://www.abhibus.com/privacy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "act-fibernet",
+      "name": "ACT Fibernet",
+      "category": "telecom",
+      "email": "consumerprivacy@actcorp.in",
+      "contact": "privacy",
+      "source": "https://www.actcorp.in/legal/privacy-policy",
       "checked": "2026-12-28"
     },
     {
@@ -43,6 +70,15 @@
       "email": "data.privacy@airindia.com",
       "contact": "privacy",
       "source": "https://www.airindia.com/in/en/privacy-policy.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "airtel",
+      "name": "Airtel",
+      "category": "telecom",
+      "email": "privacygrievance.officer@airtel.com",
+      "contact": "privacy",
+      "source": "https://www.airtel.in/privacy-center/airtel-privacy-policy",
       "checked": "2026-12-28"
     },
     {
@@ -90,6 +126,15 @@
       "source": "https://www.apollo247.com/privacy",
       "checked": "2026-12-28",
       "steps": "In the app: My Account, Help/Need Help, Account & Health Records, I want to delete my account."
+    },
+    {
+      "id": "bajaj-finserv",
+      "name": "Bajaj Finserv",
+      "category": "loans",
+      "email": "grievanceredressalteam@bajajfinserv.in",
+      "contact": "grievance",
+      "source": "https://www.bajajfinserv.in/grievance-redressal",
+      "checked": "2026-12-28"
     },
     {
       "id": "bankbazaar",
@@ -175,6 +220,15 @@
       "steps": "Use the account settings on the website."
     },
     {
+      "id": "bookmyshow",
+      "name": "BookMyShow",
+      "category": "entertainment",
+      "email": "allears@bookmyshow.com",
+      "contact": "grievance",
+      "source": "https://in.bookmyshow.com/privacy",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "branch",
       "name": "Branch",
       "category": "loans",
@@ -238,6 +292,16 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "cleartrip",
+      "name": "Cleartrip",
+      "category": "travel",
+      "email": "dpo@cleartrip.com",
+      "contact": "privacy",
+      "source": "https://www.cleartrip.com/privacy-policy/",
+      "checked": "2026-12-28",
+      "steps": "On the website: use the profile and settings sections."
+    },
+    {
       "id": "coindcx",
       "name": "CoinDCX",
       "category": "investing",
@@ -289,6 +353,15 @@
       "email": "hello@cult.fit",
       "contact": "support",
       "source": "https://static.cure.fit/privacy_cultfit.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cutshort",
+      "name": "Cutshort",
+      "category": "jobs",
+      "email": "hello@cutshort.io",
+      "contact": "support",
+      "source": "https://cutshort.io/privacy",
       "checked": "2026-12-28"
     },
     {
@@ -455,6 +528,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "icici-lombard",
+      "name": "ICICI Lombard",
+      "category": "insurance",
+      "email": "customersupport@icicilombard.com",
+      "contact": "support",
+      "source": "https://www.icicilombard.com/grievance-redressal",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "indiamart",
       "name": "IndiaMART",
       "category": "shopping",
@@ -516,6 +598,15 @@
       "email": "help@jeevansathi.com",
       "contact": "support",
       "source": "https://www.jeevansathi.com/privacy-policy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "jio",
+      "name": "Jio",
+      "category": "telecom",
+      "email": "grievance.officer@jio.com",
+      "contact": "grievance",
+      "source": "https://www.jio.com/en-in/jio-shield-app-privacy-policy/",
       "checked": "2026-12-28"
     },
     {
@@ -676,6 +767,15 @@
       "steps": "On the website: close your account on the profile settings page."
     },
     {
+      "id": "mobikwik",
+      "name": "MobiKwik",
+      "category": "payments",
+      "email": "privacy.officer@mobikwik.com",
+      "contact": "privacy",
+      "source": "https://www.mobikwik.com/privacypolicy",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "moj",
       "name": "Moj",
       "category": "entertainment",
@@ -731,6 +831,15 @@
       "steps": "On the website: use the settings in your account."
     },
     {
+      "id": "navi",
+      "name": "Navi",
+      "category": "payments",
+      "email": "help@navi.com",
+      "contact": "support",
+      "source": "https://navi.com/customer-grievance-redressal",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "netmeds",
       "name": "Netmeds",
       "category": "health",
@@ -764,6 +873,15 @@
       "email": "privacy@nykaa.com",
       "contact": "privacy",
       "source": "https://www.nykaa.com/privacy-policy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "category": "travel",
+      "email": "support@olacabs.com",
+      "contact": "grievance",
+      "source": "https://www.olacabs.com/tnc?doc=india-privacy-policy",
       "checked": "2026-12-28"
     },
     {
@@ -822,6 +940,16 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "phonepe",
+      "name": "PhonePe",
+      "category": "payments",
+      "email": "pno@phonepe.com",
+      "contact": "grievance",
+      "source": "https://www.phonepe.com/grievance-policy",
+      "checked": "2026-12-28",
+      "steps": "In the app: use the Help section."
+    },
+    {
       "id": "physics-wallah",
       "name": "Physics Wallah",
       "category": "education",
@@ -851,6 +979,15 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "porter",
+      "name": "Porter",
+      "category": "delivery",
+      "email": "itgo@theporter.in",
+      "contact": "grievance",
+      "source": "https://porter.in/privacy-policy",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "practo",
       "name": "Practo",
       "category": "health",
@@ -869,6 +1006,24 @@
       "checked": "2026-12-28"
     },
     {
+      "id": "pvr-inox",
+      "name": "PVR INOX",
+      "category": "entertainment",
+      "email": "admin@pvrcinemas.com",
+      "contact": "support",
+      "source": "https://www.pvrinox.com/privacy-policy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "quikr",
+      "name": "Quikr",
+      "category": "shopping",
+      "email": "support@quikr.com",
+      "contact": "support",
+      "source": "https://hassan.quikr.com/html/policies.php",
+      "checked": "2026-12-28"
+    },
+    {
       "id": "rapido",
       "name": "Rapido",
       "category": "travel",
@@ -884,6 +1039,15 @@
       "email": "privacy@redbus.com",
       "contact": "privacy",
       "source": "https://www.redbus.in/info/privacypolicy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "reliance-digital",
+      "name": "Reliance Digital",
+      "category": "shopping",
+      "email": "grievance.reliancedigital@ril.com",
+      "contact": "grievance",
+      "source": "https://www.reliancedigital.in/c/privacy-policy",
       "checked": "2026-12-28"
     },
     {
@@ -920,6 +1084,15 @@
       "email": "privacy@infoedge.com",
       "contact": "privacy",
       "source": "https://www.shiksha.com/shikshaHelp/ShikshaHelp/privacyPolicy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "shine",
+      "name": "Shine",
+      "category": "jobs",
+      "email": "compliance@shine.com",
+      "contact": "grievance",
+      "source": "https://www.shine.com/privacypolicy",
       "checked": "2026-12-28"
     },
     {
@@ -1001,6 +1174,15 @@
       "email": "privacy@tatacapital.com",
       "contact": "privacy",
       "source": "https://www.tatacapital.com/privacy_commitment_mobile.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "tata-cliq",
+      "name": "Tata CLiQ",
+      "category": "shopping",
+      "email": "grievance.officer@tatacliq.com",
+      "contact": "grievance",
+      "source": "https://luxury.tatacliq.com/explore/privacy-policy",
       "checked": "2026-12-28"
     },
     {
@@ -1128,6 +1310,15 @@
       "email": "dpo@zee.com",
       "contact": "privacy",
       "source": "https://www.zee5.com/privacypolicy",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "zepto",
+      "name": "Zepto",
+      "category": "food",
+      "email": "legal@zepto.com",
+      "contact": "grievance",
+      "source": "https://www.zepto.com/s/privacy-policy",
       "checked": "2026-12-28"
     },
     {

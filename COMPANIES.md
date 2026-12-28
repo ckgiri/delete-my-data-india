@@ -1,6 +1,6 @@
 # Company email list
 
-125 companies. This page is made from [docs/companies.json](docs/companies.json), so make changes there.
+146 companies. This page is made from [docs/companies.json](docs/companies.json), so make changes there.
 
 ## Food and groceries
 
@@ -14,6 +14,7 @@
 | Licious | grievanceofficer@licious.com | [Policy](https://www.licious.in/privacy-policy) | 2026-12-28 |
 | magicpin | grievance@magicpin.in | [Policy](https://magicpin.in/deals/privacy) | 2026-12-28 |
 | Swiggy | grievances@swiggy.in | [Policy](https://www.swiggy.com/privacy-policy) | 2026-12-28 |
+| Zepto | legal@zepto.com | [Policy](https://www.zepto.com/s/privacy-policy) | 2026-12-28 |
 | Zomato | privacy@zomato.com | [Policy](https://www.zomato.com/privacy) | 2026-12-28 |
 
 ## Shopping
@@ -37,20 +38,26 @@
 | Nykaa | privacy@nykaa.com | [Policy](https://www.nykaa.com/privacy-policy) | 2026-12-28 |
 | Pepperfry | grievanceofficer@pepperfry.com | [Policy](https://www.pepperfry.com/tnc/privacy-policy.html) | 2026-12-28 |
 | Purplle | grievanceid@purplle.com | [Policy](https://www.purplle.com/pr/privacy-policy) | 2026-12-28 |
+| Quikr | support@quikr.com | [Policy](https://hassan.quikr.com/html/policies.php) | 2026-12-28 |
+| Reliance Digital | grievance.reliancedigital@ril.com | [Policy](https://www.reliancedigital.in/c/privacy-policy) | 2026-12-28 |
 | Shopsy | privacy.grievance@flipkart.com | [Policy](https://www.flipkart.com/pages/shopsy-privacy-policy) | 2026-12-28 |
 | Snapdeal | grievanceofficer@snapdeal.com | [Policy](https://www.snapdeal.com/page/privacy-policy) | 2026-12-28 |
+| Tata CLiQ | grievance.officer@tatacliq.com | [Policy](https://luxury.tatacliq.com/explore/privacy-policy) | 2026-12-28 |
 | Tata Neu | grievances@tataneu.com | [Policy](https://www.tatadigital.com/privacy-policy) | 2026-12-28 |
 
 ## Travel
 
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
+| AbhiBus | support@abhibus.com | [Policy](https://www.abhibus.com/privacy) | 2026-12-28 |
 | Air India | data.privacy@airindia.com | [Policy](https://www.airindia.com/in/en/privacy-policy.html) | 2026-12-28 |
+| Cleartrip | dpo@cleartrip.com | [Policy](https://www.cleartrip.com/privacy-policy/) | 2026-12-28 |
 | ConfirmTkt | support@confirmtkt.com | [Policy](https://www.confirmtkt.com/privacypolicy.htm) | 2026-12-28 |
 | EaseMyTrip | care@easemytrip.com | [Policy](https://www.easemytrip.com/privacy-policy.html) | 2026-12-28 |
 | Goibibo | privacy@go-mmt.com | [Policy](https://www.goibibo.com/info/privacy) | 2026-12-28 |
 | ixigo | privacy@ixigo.com | [Policy](https://www.iubenda.com/privacy-policy/696667) | 2026-12-28 |
 | MakeMyTrip | privacy@go-mmt.com | [Policy](https://www.makemytrip.com/legal/in/eng/privacy_policy.html) | 2026-12-28 |
+| Ola | support@olacabs.com | [Policy](https://www.olacabs.com/tnc?doc=india-privacy-policy) | 2026-12-28 |
 | OYO | dataprotection@oyorooms.com | [Policy](https://www.oyorooms.com/privacy-policy/) | 2026-12-28 |
 | Park+ | grievance.officer@myparkplus.com | [Policy](https://parkplus.io/privacy-policy/) | 2026-12-28 |
 | Rapido | nodalofficer@rapido.bike | [Policy](https://rapido.bike/privacy.html) | 2026-12-28 |
@@ -62,6 +69,9 @@
 
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
+| ACT Fibernet | consumerprivacy@actcorp.in | [Policy](https://www.actcorp.in/legal/privacy-policy) | 2026-12-28 |
+| Airtel | privacygrievance.officer@airtel.com | [Policy](https://www.airtel.in/privacy-center/airtel-privacy-policy) | 2026-12-28 |
+| Jio | grievance.officer@jio.com | [Policy](https://www.jio.com/en-in/jio-shield-app-privacy-policy/) | 2026-12-28 |
 | Tata Play | grievance.officer@tataplay.com | [Policy](https://www.tataplay.com/dth/privacy-policy) | 2026-12-28 |
 | Truecaller | rgo.india@truecaller.com | [Policy](https://www.truecaller.com/privacy-policy) | 2026-12-28 |
 | Vi | privacyofficer@vodafoneidea.com | [Policy](https://www.myvi.in/privacy-policy) | 2026-12-28 |
@@ -73,12 +83,16 @@
 | BHIM | privacy.support@npci.org.in | [Policy](https://www.bhimupi.org.in/privacy-policy) | 2026-12-28 |
 | Freecharge | grievanceofficer@freechargebiz.com | [Policy](https://www.freechargebiz.in/termsandconditions) | 2026-12-28 |
 | Jupiter | privacy@jupiter.money | [Policy](https://jupiter.money/privacy-policy-detail/) | 2026-12-28 |
+| MobiKwik | privacy.officer@mobikwik.com | [Policy](https://www.mobikwik.com/privacypolicy) | 2026-12-28 |
+| Navi | help@navi.com | [Policy](https://navi.com/customer-grievance-redressal) | 2026-12-28 |
 | Paytm | privacy.grievanceofficer@paytm.com | [Policy](https://paytm.com/company/terms-and-conditions?company=one97&tab=privacy) | 2026-12-28 |
+| PhonePe | pno@phonepe.com | [Policy](https://www.phonepe.com/grievance-policy) | 2026-12-28 |
 
 ## Loans and credit
 
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
+| Bajaj Finserv | grievanceredressalteam@bajajfinserv.in | [Policy](https://www.bajajfinserv.in/grievance-redressal) | 2026-12-28 |
 | BankBazaar | privacy@bankbazaar.com | [Policy](https://www.bankbazaar.com/legal/app-privacy.html) | 2026-12-28 |
 | Branch | gro@branch.co | [Policy](https://branch.co/pp) | 2026-12-28 |
 | CASHe | grievance@cashe.co.in | [Policy](https://info.cashe.co.in/privacy-policy.html) | 2026-12-28 |
@@ -99,6 +113,7 @@
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
 | Digit | hello@godigit.com | [Policy](https://www.godigit.com/privacy-policy/app) | 2026-12-28 |
+| ICICI Lombard | customersupport@icicilombard.com | [Policy](https://www.icicilombard.com/grievance-redressal) | 2026-12-28 |
 | InsuranceDekho | grievance@insurancedekho.com | [Policy](https://www.insurancedekho.com/privacy-policy) | 2026-12-28 |
 | Policybazaar | grievance@policybazaar.com | [Policy](https://www.policybazaar.com/legal-and-admin-policies/) | 2026-12-28 |
 | Star Health | privacy@starhealth.in | [Policy](https://www.starhealth.in/privacy-policy/) | 2026-12-28 |
@@ -107,6 +122,7 @@
 
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
+| 5paisa | support@5paisa.com | [Policy](https://www.5paisa.com/privacy-policy) | 2026-12-28 |
 | Angel One | dpo@angelone.in | [Policy](https://www.angelone.in/privacy-policy) | 2026-12-28 |
 | CoinDCX | dpo@coindcx.com | [Policy](https://coindcx.com/legal/privacy-policy-coindcx) | 2026-12-28 |
 | CoinSwitch | support@coinswitch.co | [Policy](https://coinswitch.co/privacy-policy) | 2026-12-28 |
@@ -121,9 +137,11 @@
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
 | Apna | support@apna.co | [Policy](https://apna.co/privacy) | 2026-12-28 |
+| Cutshort | hello@cutshort.io | [Policy](https://cutshort.io/privacy) | 2026-12-28 |
 | foundit | privacypolicy@foundit.in | [Policy](https://www.foundit.in/info/privacy) | 2026-12-28 |
 | Internshala | privacy@internshala.com | [Policy](https://internshala.com/privacy) | 2026-12-28 |
 | Naukri | privacy@infoedge.com | [Policy](https://www.naukri.com/privacypolicy) | 2026-12-28 |
+| Shine | compliance@shine.com | [Policy](https://www.shine.com/privacypolicy) | 2026-12-28 |
 | WorkIndia | help@workindia.in | [Policy](https://www.workindia.in/app-privacy/) | 2026-12-28 |
 
 ## Property
@@ -178,6 +196,7 @@
 
 | Company | Write to | Found in | Checked |
 |---|---|---|---|
+| BookMyShow | allears@bookmyshow.com | [Policy](https://in.bookmyshow.com/privacy) | 2026-12-28 |
 | Dailyhunt | grievance.officer@eternoinfo.com | [Policy](https://www.dailyhunt.in/privacy/) | 2026-12-28 |
 | Inshorts | grievances@inshorts.group | [Policy](https://www.inshorts.com/android/privacy) | 2026-12-28 |
 | JioHotstar | hello@jiohotstar.com | [Policy](https://www.hotstar.com/privacy-policy/in) | 2026-12-28 |
@@ -186,6 +205,7 @@
 | Kuku FM | support@kukufm.com | [Policy](https://kukufm.com/privacy-policy) | 2026-12-28 |
 | Moj | grievance@sharechat.co | [Policy](https://help.mojapp.in/policies/privacy-policy/) | 2026-12-28 |
 | Pocket FM | privacy@pocketfm.com | [Policy](https://www.pocketfm.com/privacy-policy/) | 2026-12-28 |
+| PVR INOX | admin@pvrcinemas.com | [Policy](https://www.pvrinox.com/privacy-policy) | 2026-12-28 |
 | ShareChat | grievance@sharechat.co | [Policy](https://help.sharechat.com/policies/privacy-policy) | 2026-12-28 |
 | ZEE5 | dpo@zee.com | [Policy](https://www.zee5.com/privacypolicy) | 2026-12-28 |
 
@@ -206,3 +226,4 @@
 |---|---|---|---|
 | Blue Dart | dpobde@bluedart.com | [Policy](https://www.bluedart.com/privacy-policy) | 2026-12-28 |
 | Delhivery | privacy@delhivery.com | [Policy](https://www.delhivery.com/privacy-policy) | 2026-12-28 |
+| Porter | itgo@theporter.in | [Policy](https://porter.in/privacy-policy) | 2026-12-28 |

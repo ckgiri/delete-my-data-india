@@ -29,3 +29,11 @@ test('ids and names appear once', () => {
 test('COMPANIES.md matches the data (run "npm run list")', () => {
   assert.equal(read('../COMPANIES.md').replace(/\r\n/g, '\n'), makeList(data))
 })
+
+test('the README gives the right numbers', () => {
+  const readme = read('../README.md')
+  const support = data.companies.filter((c) => c.contact === 'support').length
+  assert.match(readme, new RegExp(`See all ${data.companies.length} companies`))
+  assert.match(readme, new RegExp(`There are ${data.companies.length},`))
+  assert.match(readme, new RegExp(`For ${support} companies`))
+})
