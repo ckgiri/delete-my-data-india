@@ -1,0 +1,12 @@
+{
+  "name": "delete-my-data-india",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ask Indian companies to delete your personal data",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "list": "node scripts/list.mjs"
+  }
+}

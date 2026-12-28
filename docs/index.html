@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Delete My Data India: ask companies to delete your data</title>
+<meta name="description" content="Pick an Indian company, get a ready letter in English or Hindi, and send it from your own email. Free, no sign-up, nothing is uploaded.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the form</a>
+<header>
+  <div class="wrap">
+    <h1>Delete My Data India</h1>
+    <p class="lead">Old apps may still have your name, number and address. Ask them to delete it.</p>
+    <ul class="facts">
+      <li>Free, no sign-up</li>
+      <li>You send from your own email</li>
+      <li>Your details stay in this browser</li>
+    </ul>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <noscript><p class="note">This page needs JavaScript to write your letter. You can also use the email list and sample letter on <a href="https://github.com/ckgiri/delete-my-data-india">GitHub</a>.</p></noscript>
+
+  <section aria-labelledby="h-you">
+    <h2 id="h-you"><span>1</span> Your details</h2>
+    <p>Use the phone number and email you gave the company. They need these to find your account.</p>
+    <form id="you" class="fields" autocomplete="on">
+      <label>Your name <input id="name" name="name" autocomplete="name" maxlength="80"></label>
+      <label>Phone number <input id="phone" name="tel" type="tel" autocomplete="tel" maxlength="20"></label>
+      <label>Email <input id="email" name="email" type="email" autocomplete="email" maxlength="120"></label>
+      <label>What do you want?
+        <select id="kind">
+          <option value="delete">Delete my account and data</option>
+          <option value="marketing">Only stop marketing calls and messages</option>
+        </select>
+      </label>
+      <label>Letter language
+        <select id="lang"><option value="en">English</option><option value="hi">हिंदी</option></select>
+      </label>
+    </form>
+    <label class="check"><input type="checkbox" id="remember"> Remember my details in this browser. Leave this off on a shared computer.</label>
+  </section>
+
+  <section class="note" aria-labelledby="h-before">
+    <h2 id="h-before">Before you ask</h2>
+    <ul>
+      <li>Move out any wallet money, points and refunds. You may lose them.</li>
+      <li>Save the bills, policy papers, tickets and certificates you need.</li>
+      <li>Close loans, investments and policies first. A company can refuse while they are open.</li>
+      <li>Never send an OTP, PIN or password to anyone.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-pick">
+    <h2 id="h-pick"><span>2</span> Pick a company</h2>
+    <div class="fields two">
+      <label>Search <input id="search" type="search" placeholder="Swiggy, loans, jobs…"></label>
+      <label>Type <select id="category"><option value="">All types</option></select></label>
+    </div>
+    <p id="count" role="status"></p>
+    <ul id="list" class="list"></ul>
+  </section>
+
+  <section aria-labelledby="h-sent">
+    <h2 id="h-sent"><span>3</span> Your requests</h2>
+    <p id="none">Nothing here yet. After you send a letter, press “I sent it” to keep track.</p>
+    <ul id="sent" class="list"></ul>
+    <button type="button" id="clear" class="plain" hidden>Remove everything saved in this browser</button>
+  </section>
+
+  <section aria-labelledby="h-law">
+    <h2 id="h-law">What the law says</h2>
+    <p id="law"></p>
+    <p>Companies can keep some data when another law asks for it. Banks and lenders, for example, must keep identity records for five years after you leave. This page gives general information. It is not legal advice.</p>
+  </section>
+</main>
+<footer class="wrap">
+  <p><a href="https://github.com/ckgiri/delete-my-data-india">Source code</a> · <a href="https://github.com/ckgiri/delete-my-data-india/issues">Report a wrong email</a> · Not connected with any company on this list.</p>
+</footer>
+
+<dialog id="dialog" aria-labelledby="d-title">
+  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <h2 id="d-title"></h2>
+  <p id="d-steps" class="note"></p>
+  <p>To: <strong id="d-to"></strong></p>
+  <p id="d-missing" class="warn" hidden>Add your name and a phone number or email first, so the company can find your account.</p>
+  <label>Subject <input id="d-subject"></label>
+  <label>Letter. You can change it. <textarea id="d-body" rows="14"></textarea></label>
+  <div class="buttons">
+    <a id="d-mail" class="button" href="#">Open in my mail app</a>
+    <a id="d-gmail" class="button" href="#" target="_blank" rel="noopener noreferrer">Open in Gmail</a>
+    <button type="button" id="d-copy">Copy letter</button>
+  </div>
+  <p id="d-status" role="status"></p>
+  <button type="button" id="d-sent" class="main">I sent it</button>
+  <p class="small">Email found in the <a id="d-source" target="_blank" rel="noopener noreferrer">company's own policy</a> on <span id="d-checked"></span>.</p>
+</dialog>
+</body>
+</html>

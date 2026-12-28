@@ -1,0 +1,20 @@
+name: Add or correct a company
+description: A company is missing, or its email is wrong
+title: 'Company: '
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please do not write your own phone number, email or account details.
+  - type: input
+    id: company
+    attributes: { label: Company or app name }
+    validations: { required: true }
+  - type: input
+    id: email
+    attributes: { label: Email for privacy or complaints }
+  - type: input
+    id: source
+    attributes: { label: Link to the company page that shows this email }
+  - type: textarea
+    id: note
+    attributes: { label: Anything else, for example the email bounced }

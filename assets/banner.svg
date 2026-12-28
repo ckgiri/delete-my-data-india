@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Delete My Data India. Ask companies to delete what they know about you." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#0b3f3b"/>
+<text x="60" y="140" font-size="58" font-weight="700" fill="#fff">Delete My Data</text><text x="60" y="206" font-size="58" font-weight="700" fill="#ffc145">India</text>
+<text x="60" y="260" font-size="23" fill="#c4dedb">Ask companies to delete what they know about you</text>
+<rect x="690" y="50" width="440" height="260" rx="16" fill="#fff"/>
+<text x="726" y="100" font-size="22" font-weight="700" fill="#0b3f3b">What an old app still has</text>
+<g font-size="19" fill="#51605f"><text x="726" y="142">Name</text><text x="726" y="176">Phone</text><text x="726" y="210">Home address</text></g>
+<g fill="#0b3f3b"><rect x="900" y="126" width="190" height="20" rx="4"/><rect x="900" y="160" width="190" height="20" rx="4"/><rect x="900" y="194" width="190" height="20" rx="4"/></g>
+<rect x="726" y="236" width="364" height="48" rx="10" fill="#ffc145"/>
+<text x="908" y="267" font-size="20" font-weight="700" fill="#0b3f3b" text-anchor="middle">Please delete my account</text>
+</svg>
